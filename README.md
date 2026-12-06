@@ -90,9 +90,14 @@ needs an X server.
 
 ## Install
 
-Each release is a `.vsix` on the
-[Releases page](https://github.com/oculix-org/sikuliVS/releases). There is no marketplace
-listing, so check back there for new versions rather than waiting to be offered one.
+Search for **sikuliVS** in the Extensions view. VSCodium installs it from
+[Open VSX](https://open-vsx.org/extension/tyson-01/sikulivs) and VS Code from the
+[Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=tyson-01.sikulivs),
+and both keep it up to date.
+
+Every release is also a `.vsix` on the
+[Releases page](https://github.com/oculix-org/sikuliVS/releases), for an editor that can
+reach neither:
 
 ```bash
 codium --install-extension sikulivs-<version>.vsix
