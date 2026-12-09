@@ -15,6 +15,9 @@ vsc-extension-quickstart.md
 package-lock.json
 *.vsix
 
+# The README banner is fetched from the repository, so it stays out of the package.
+media/banner.png
+
 # Local scaffolding that is not part of the project.
 private/**
 roadmap.txt

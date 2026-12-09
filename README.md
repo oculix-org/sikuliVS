@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1cf62832-8dac-4345-b599-0f2453d79e64" width="900"
+  <img src="media/banner.png" width="900"
        alt="SikuliVS: the OculiX gecko reaches out of a VS Code editor, picks an image out of the code and finds it on screen">
 </p>
 
